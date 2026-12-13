@@ -1,3 +1,15 @@
+# Southern Vietnamese Learning Workbench
+
+A free, open-source learning site for **Southern Vietnamese** — the dialect most textbooks skip. Built for self-learners who need real southern pronunciation, everyday conversation, pronoun usage, and review tools in one place.
+
+Features: southern pronunciation training, pronoun coach with real-life scenarios, daily dialogue lessons, core spoken grammar, vocabulary and phrase database, reading articles, mistake radar with rescue phrases, spaced review box, local RAG Q&A, and TTS shadowing practice.
+
+Run locally: `node server.mjs`, then open http://localhost:5178
+
+Licensed under MIT. Contributions and corrections welcome.
+
+---
+
 # 南越語學習工作台
 
 這是一個本機版南越越南語學習網站，重點放在南越口音、日常對話、核心文法、詞句複習、跟讀錄音與 RAG 知識庫問答。
@@ -9,7 +21,7 @@
 在 PowerShell 進入專案資料夾：
 
 ```powershell
-cd "C:\Users\steve\OneDrive\桌面\越南語學習(南越)"
+cd southern-vietnamese-learning
 node server.mjs
 ```
 
